@@ -3,7 +3,8 @@
 [![Top language](https://img.shields.io/github/languages/top/SegoCode/MyAnimeList?style=flat-square)](https://github.com/SegoCode/MyAnimeList)
 [![Repository size](https://img.shields.io/github/repo-size/SegoCode/MyAnimeList?style=flat-square&label=repo%20size)](https://github.com/SegoCode/MyAnimeList)
 [![Commit activity per year](https://img.shields.io/github/commit-activity/y/SegoCode/MyAnimeList?style=flat-square&label=commits)](https://github.com/SegoCode/MyAnimeList/graphs/commit-activity)
-[![License: MIT License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/SegoCode/MyAnimeList/blob/main/LICENSE)
+[![AI: Mostly Human](https://img.shields.io/badge/AI-Mostly%20Human-007ec6?style=flat-square)](https://github.com/SegoCode/MyAnimeList)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://github.com/SegoCode/MyAnimeList/blob/main/LICENSE)
 [![Bitcoin BTC](https://img.shields.io/badge/buy_me_a_coffee-BTC-F7931A?style=flat-square&logo=bitcoin&logoColor=white)](https://github.com/SegoCode/SegoCode/discussions/2)
 
 Personal MyAnimeList gallery generator. It reads completed anime URLs from `docs/completed`, fetches cover images from the Jikan API and writes a visual gallery to `docs/README.md`.
